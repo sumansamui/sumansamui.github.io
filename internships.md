@@ -36,6 +36,6 @@ Applications are invited from motivated students for research internships in AI/
 
 ## How to apply
 
-Fill out the application form: [INSERT GOOGLE FORM LINK]
+Fill out the application form: [GOOGLE FORM LINK](https://forms.gle/VuAvc8ivCJNp2FQo8)
 
 For queries, email ssamui.ece@nitdgp.ac.in.

@@ -6,9 +6,9 @@ permalink: /publications/
 
 # Publications
 
-Google Scholar: 423 citations, h-index 9, i10-index 8 (as of November 2026). Full profile: [Google Scholar](https://scholar.google.com/citations?user=qqAWDd4AAAAJ&hl=en). ORCID: [0000-0002-3139-9646](https://orcid.org/0000-0002-3139-9646).
+Full profile: [Google Scholar](https://scholar.google.com/citations?user=qqAWDd4AAAAJ&hl=en). ORCID: [0000-0002-3139-9646](https://orcid.org/0000-0002-3139-9646).
 
-Author name shown in bold. Selected recent and representative work is listed below.
+Selected recent and representative work is listed below.
 
 ## Journals
 
