@@ -20,12 +20,14 @@ minima:
 
 # Pages
 header_pages:
-  - teaching.md
-  - positions.md
+  - research.md
   - projects.md
-  - talks.md
-  - appendices.md
-  - blog.md
+  - publications.md
+  - teaching.md
+  - openings.md
+  - internships.md
+  - cv.md
+  - contact.md
 
 # Collections
 collections:
