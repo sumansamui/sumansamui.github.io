@@ -38,11 +38,7 @@ Lab components:
 - Timing analysis
 - Mini ASIC design project
 
-Resources:
-
-- [Lecture 1 slides](assets/EC9036/lecture1.pdf)
-- [Lecture 2 slides](assets/EC9036/lecture2.pdf)
-- [Lab manual](assets/EC9036/labs/lab_manual.pdf)
+Resources: [GitHub](https://github.com/sumansamui)
 
 ## ECC504 - Artificial Intelligence and Machine Learning
 
@@ -52,7 +48,7 @@ Semester: Even
 
 Course description. Fundamental and modern concepts in artificial intelligence and machine learning, covering supervised and unsupervised learning, model evaluation, neural networks, optimization, and applications.
 
-Syllabus: [Download ECC504 course content (PDF)](assets/ECC504_syllabus.pdf)
+
 
 Lecture modules:
 
@@ -73,8 +69,4 @@ Lab components:
 - Neural network training with TensorFlow or PyTorch
 - Mini projects in image, speech, or data classification
 
-Resources:
-
-- [Lecture 1 slides](assets/ECC504/lecture1.pdf)
-- [Lecture 2 slides](assets/ECC504/lecture2.pdf)
-- [Lab manual](assets/ECC504/labs/lab_manual.pdf)
+Resources: [GitHub](https://github.com/sumansamui)
