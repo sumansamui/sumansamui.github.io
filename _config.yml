@@ -8,8 +8,8 @@ github_username: sumansamui
 
 # Extra social links (ORCID + LinkedIn)
 social_links:
-  - { platform: linkedin, user_url: "https://www.linkedin.com/in/YOUR-LINKEDIN-ID" }
-  - { platform: orcid,    user_url: "https://orcid.org/YOUR-ORCID-ID" }
+  - { platform: linkedin, user_url: "https://in.linkedin.com/in/suman-samui-31488820" }
+  - { platform: orcid,    user_url: "https://orcid.org/0000-0002-3139-9646" }
 
 # Jekyll theme
 theme: minima

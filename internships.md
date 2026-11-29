@@ -4,49 +4,38 @@ title: "Internships"
 permalink: /internships/
 ---
 
-# Research Internship Opportunities
-### Winter / Summer 2026–27
+# Research internship opportunities
 
-Applications are invited from motivated students for research internships in **AI/ML, Agentic AI, Edge AI (TinyML), Biosignal Processing, and VLSI**. Interns will work on one of the projects below, contributing to ongoing research with the potential for a publication or a deployable prototype.
+## Winter and summer 2026-27
 
----
+Applications are invited from motivated students for research internships in AI/ML, agentic AI, edge AI (TinyML), biosignal processing, and VLSI. Interns will work on one of the projects below and contribute to ongoing research, with the possibility of a publication or a working prototype.
 
-## Available Projects
+## Available projects
 
-**1. LLM-as-Judge Multi-Agent System for Automated Viva Evaluation**  
-Build a multi-agent LLM pipeline that conducts and grades oral examinations, with scaffolding-aware, rubric-based assessment. *(Agentic AI / LLM · Python)*
+1. LLM-as-judge multi-agent system for automated viva evaluation. A multi-agent LLM pipeline that conducts and grades oral examinations using rubric-based, scaffolding-aware assessment. (Agentic AI / LLM, Python)
 
-**2. Lightweight ECG Arrhythmia Classifier for Wearable Deployment**  
-Design an interpretable, edge-deployable deep learning model for real-time arrhythmia detection on resource-constrained hardware. *(Biosignal / TinyML)*
+2. Lightweight ECG arrhythmia classifier for wearable deployment. An interpretable, edge-deployable model for real-time arrhythmia detection on resource-constrained hardware. (Biosignal, TinyML)
 
-**3. Knowledge Distillation for Compressing Audio CNNs on Edge Devices**  
-Apply knowledge distillation to shrink audio classification models for microcontroller/edge deployment without sacrificing accuracy. *(Audio / Model Compression)*
+3. Knowledge distillation for compressing audio CNNs on edge devices. Distillation methods to reduce audio classification models for microcontroller deployment while retaining accuracy. (Audio, model compression)
 
-**4. Agentic RAG Assistant for Lab Documentation & Paper Search**  
-Develop a retrieval-augmented agentic assistant that answers questions over research papers and lab documents with source citations. *(Agentic AI / RAG · Python)*
+4. Agentic RAG assistant for lab documentation and paper search. A retrieval-augmented assistant that answers questions over research papers and lab documents with source citations. (Agentic AI / RAG, Python)
 
-**5. CORDIC-Based VLSI Architecture for Hardware-Efficient Deep Learning Units**  
-Design and FPGA-prototype a CORDIC-based datapath for neural-network activation/transform functions, targeting low-area, high-throughput edge inference (RTL design, fixed-point analysis, synthesis benchmarking). *(VLSI / Hardware Acceleration · Verilog/VHDL)*
+5. CORDIC-based VLSI architecture for hardware-efficient deep-learning units. An FPGA-prototyped CORDIC datapath for neural-network activation and transform functions, with RTL design, fixed-point analysis, and synthesis benchmarking. (VLSI, Verilog/VHDL)
 
-**6. Lightweight Dual-Pathology Auscultation: Edge-Deployable Heart & Lung Sound Classification via Knowledge Distillation**  
-Build a compact model that jointly detects cardiac (murmur) and respiratory (crackle/wheeze) abnormalities from stethoscope recordings, distilled and quantized for microcontroller deployment. *(Biosignal / Edge AI)*
+6. Lightweight dual-pathology auscultation. A compact model that jointly detects cardiac (murmur) and respiratory (crackle, wheeze) abnormalities from stethoscope recordings, distilled and quantized for microcontroller deployment. (Biosignal, edge AI)
 
----
-
-## Eligibility & Terms
+## Eligibility and terms
 
 | Item | Detail |
 |---|---|
-| **Eligibility** | Open to all institutions; UG (final year) and PG students with a background in Python/ML (or Verilog/VHDL for Project 5) preferred. Enthusiasm and commitment matter more than prior publications. |
-| **Mode** | Hybrid — remote with periodic on-campus interaction at NIT Durgapur. |
-| **Duration** | Minimum 1 month, starting 15 December 2026 (extendable based on progress and project requirements). |
-| **Applications** | Rolling basis — apply early, as positions are filled as suitable candidates are found. |
-| **Reward & Recognition** | Authorship/credit in a resulting research publication is possible, subject to fulfilling all terms and conditions and the required contribution. A small token of appreciation may be given for outstanding performance. |
+| Eligibility | Open to all institutions. Final-year UG and PG students with a background in Python/ML, or Verilog/VHDL for Project 5, are preferred. |
+| Mode | Hybrid: remote with periodic on-campus interaction at NIT Durgapur. |
+| Duration | Minimum one month, starting 15 December 2026, extendable based on progress and project requirements. |
+| Applications | Considered on a rolling basis. Early applications are encouraged, as positions are filled as suitable candidates are found. |
+| Recognition | Authorship or credit in a resulting publication is possible, subject to the required contribution and to meeting the terms of the work. A small token of appreciation may be offered for outstanding performance. |
 
----
+## How to apply
 
-## How to Apply
+Fill out the application form: [INSERT GOOGLE FORM LINK]
 
-Fill out the application form → **[INSERT GOOGLE FORM LINK]**
-
-For queries, email **ssamui.ece@nitdgp.ac.in**.
+For queries, email ssamui.ece@nitdgp.ac.in.

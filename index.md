@@ -44,7 +44,7 @@ Below is a list of journals and conferences for which I have served as a reviewe
 - Journal of Bionic Engineering (1)    
 - BIO Integration (1)
 
-## 📬 Contact
+## Contact
 
 - **Email:** ssamui.ece@nitdgp.ac.in  
 - **Office:** Department of Electronics and Communication Engineering, NIT Durgapur  

@@ -4,41 +4,28 @@ title: Research
 permalink: /research/
 ---
 
-# Research Overview
+# Research
 
-My research builds **machine learning that runs on resource-constrained hardware** — bringing computational intelligence to edge devices and microcontrollers. Core application domains: **audio/speech processing** and **biomedical signal analysis**. I combine deep learning with signal processing, model compression, and hardware-aware optimization.
+My work develops machine learning models that run on resource-constrained hardware, with a focus on audio/speech processing and biomedical signal analysis. I combine deep learning with statistical signal processing, model compression, and hardware-aware design so that models can be deployed on microcontrollers and other edge devices.
 
----
+## Main directions
 
-## Research Themes
+**Audio and speech processing.** Speech enhancement, keyword spotting, spoken language identification, speaker diarization, and acoustic event recognition, with an emphasis on compact models suitable for on-device use.
 
-### 🔊 Audio & Speech Processing
-Speech enhancement, keyword spotting (KWS), spoken language identification, speaker diarization, and acoustic event recognition — with emphasis on lightweight, deployable models.
+**Biomedical signal analysis.** Classification of ECG, EMG, EEG, and heart/lung sounds for wearable and point-of-care settings, including interpretable and edge-deployable models.
 
-### 🫀 Biomedical Signal Analysis
-Edge-deployable models for ECG (arrhythmia), EMG (gesture/myoelectric control), EEG, and heart/lung sound classification. Focus on interpretability and on-device inference for wearable health monitoring.
+**TinyML and edge AI.** Deployment of neural networks on STM32, ESP32, and Raspberry Pi platforms, including quantization and hardware-in-the-loop evaluation.
 
-### 📦 TinyML & Edge AI
-Deploying neural networks on microcontrollers (STM32, ESP32) and single-board computers (Raspberry Pi). Quantization, hardware-in-the-loop evaluation, and real-time constraints.
+**Knowledge distillation.** Compressing larger teacher models into smaller students, including cross-architecture distillation and robustness under distribution shift.
 
-### 🎓 Knowledge Distillation
-Compressing large teacher models into compact students. Teachability-aware distillation, cross-architecture KD, and distribution-shift robustness.
+**Multi-objective optimization.** Neural architecture search and hyperparameter optimization that trade off accuracy, latency, memory, and power, using Bayesian and evolutionary methods such as NSGA-II.
 
-### 🧭 Multi-Objective Optimization
-Neural architecture search (NAS) and hyperparameter tuning balancing accuracy, latency, memory, and power — using Bayesian and evolutionary (NSGA-II) methods.
+**Agentic AI and LLM/VLM systems.** Multi-agent LLM pipelines, retrieval-augmented generation, and audio-visual question answering.
 
-### 🤖 Agentic AI & LLM/VLM Systems
-Multi-agent LLM pipelines, agentic RAG, vision-language retrieval, and on-device language models — applied to education, research assistance, and multimodal QA.
+**Algorithm-to-architecture mapping.** VLSI and FPGA accelerators for deep-learning primitives, including attention, convolution, and CORDIC-based units.
 
-### 🔧 Algorithm-to-Architecture Mapping
-VLSI/FPGA accelerators for deep learning primitives (attention, convolution, CORDIC-based units).
+## Keywords
 
----
+Audio processing, computational intelligence, representation learning, TinyML, edge AI, knowledge distillation, multi-objective optimization, VLSI architecture.
 
-## Research Interests (keywords)
-
-`Audio Processing` · `Computational Intelligence` · `Representation Learning` · `TinyML` · `Edge AI` · `Knowledge Distillation` · `Multi-Objective Optimization` · `Agentic AI` · `VLSI Architecture`
-
----
-
-See my [Projects](/projects/), [Publications](png-pubs.html), and current [Openings](/openings/) for students.
+Related pages: [Projects](/projects/), [Publications](/publications/), [Openings](/openings/).

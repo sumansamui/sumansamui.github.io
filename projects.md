@@ -6,45 +6,42 @@ permalink: /projects/
 
 # Projects
 
-Selected ongoing and completed research projects from my group. Many are student-led and lead to peer-reviewed publications.
+A selection of ongoing and completed research projects. Several are student-led and have resulted in peer-reviewed publications; see the [Publications](/publications/) page for details.
 
----
+## Audio and speech
 
-## 🔊 Audio & Speech
+- Small-footprint keyword spotting for TinyML, using multi-objective neural architecture search with hardware-in-the-loop evaluation.
+- Phase-aware single-channel speech enhancement using statistical signal processing and deep learning.
+- Spoken language identification for short utterances, including ensemble and distillation-based approaches for Indian languages.
+- Benchmarking of speaker diarization frameworks for multilingual, multi-speaker conversations.
+- Raw-waveform acoustic event recognition for assistive living.
+- Spiking neural network keyword spotting for energy-efficient inference.
 
-- **TinyML Keyword Spotting** — multi-objective NAS for small-footprint KWS with hardware-in-the-loop evaluation.
-- **Speech Enhancement** — phase-aware, statistical and deep-learning based single-channel enhancement.
-- **Spoken Language Identification** — short-utterance LID with distribution-shift-robust knowledge distillation.
-- **Speaker Diarization** — benchmarking state-of-the-art frameworks for multilingual, multi-speaker conversations.
-- **Acoustic Event Recognition** — lightweight models for real-world sound classification on edge devices.
-- **SNN Keyword Spotting** — spiking neural networks for neuromorphic, energy-efficient KWS.
+## Biomedical signals
 
-## 🫀 Biomedical Signals
+- Edge-deployable and interpretable ECG arrhythmia classification.
+- Position- and orientation-invariant surface EMG classification for myoelectric control.
+- Confidence-aware edge-cloud inference for hand-gesture recognition.
+- Knowledge distillation and attention interpretability for brain tumor MRI classification.
+- Home-based cardiac risk screening.
 
-- **ECG Arrhythmia Classification** — interpretable, edge-deployable models competitive with deep baselines.
-- **Myoelectric (EMG) Control** — position/orientation-invariant gesture recognition via multi-objective optimization.
-- **Cardiac Monitoring** — home-based, agentic AI heart-risk screening.
-- **Brain Tumor MRI** — cross-architecture knowledge distillation and attention interpretability.
+## TinyML and edge deployment
 
-## 📦 TinyML & Edge AI
+- Deployment pipelines for audio and biosignal models on STM32, ESP32, and Raspberry Pi.
+- Quantization and knowledge distillation for microcontroller-grade inference.
+- Surrogate-assisted and Pareto-biased initialization for efficient architecture search.
 
-- **On-Device Deployment** — STM32 / ESP32 / Raspberry Pi pipelines for audio and biosignal models.
-- **Model Compression** — quantization and distillation for microcontroller-grade inference.
-- **Surrogate-Assisted NAS** — Pareto-biased initialization for efficient TinyML architecture search.
+## Agentic AI and LLM/VLM
 
-## 🤖 Agentic AI & LLM/VLM
+- Retrieval-augmented assistants built on local pipelines (LangChain, FAISS, Ollama).
+- Multi-agent systems for automated oral-examination evaluation.
+- Decoupled audio-visual retrieval for video question answering.
+- Lightweight vision-language models, including visual-token budgeting for Indic scripts.
 
-- **Agentic RAG Assistants** — retrieval-augmented assistants over research documents (local LangChain + FAISS + Ollama pipelines).
-- **Multi-Agent Viva Evaluation** — LLM-as-judge systems for automated oral-exam grading.
-- **Audio-Visual RAG** — decoupled audio-visual retrieval for video question answering.
-- **Lightweight VLMs** — visual-token budgeting for Indic scripts.
+## VLSI and hardware acceleration
 
-## 🔧 VLSI & Hardware Acceleration
+- FPGA accelerator cores for transformer attention on Zynq-7000.
+- CORDIC-based datapaths for deep-learning activation and transform functions.
+- High-throughput multiply-accumulate architectures for DNN inference.
 
-- **FPGA Attention Accelerator** — hardware cores for transformer attention (Zynq-7000).
-- **CORDIC-Based DL Units** — hardware-efficient activation/transform datapaths.
-- **MAC Architectures** — high-throughput multiply-accumulate units for DNN inference.
-
----
-
-Interested in working on any of these? See [Openings](/openings/) and [Internships](/internships/).
+For current opportunities to work on these topics, see [Openings](/openings/) and [Internships](/internships/).

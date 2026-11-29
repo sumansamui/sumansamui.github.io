@@ -6,115 +6,75 @@ permalink: /teaching/
 
 # Teaching
 
-Below are the courses I teach at NIT Durgapur, along with lecture materials, lab modules, and syllabus resources.
+Courses I teach at NIT Durgapur, with lecture materials, lab modules, and syllabus resources.
 
----
+## EC9036 - ASIC Design Using Verilog
 
-## 📘 EC9036 — ASIC Design Using Verilog
+Course level: M.Tech
+Department: Electronics and Communication Engineering
+Semester: Even
 
-**Course Level:** M.Tech  
-**Department:** Electronics & Communication Engineering  
-**Semester:** Even Semester  
+Course description. Fundamentals of ASIC design, covering RTL modeling, Verilog HDL, synthesis flow, simulation, testbenches, and digital hardware implementation. Students learn how logic is mapped to silicon through standard methodologies.
 
-### 🔍 Course Description
-This course introduces the fundamentals of ASIC design, covering RTL modeling, Verilog HDL, synthesis flow, simulation, testbenches, and digital hardware implementation strategies. Students learn how complex logic is mapped to silicon through industry-standard methodologies.
+Syllabus: [Download EC9036 course content (PDF)](assets/EC9036_syllabus.pdf)
 
-### 📄 Syllabus / Course Content
-👉 [Download EC9036 Course Content (PDF)](assets/EC9036_syllabus.pdf)
+Lecture modules:
 
-*(Upload your syllabus PDF to the `assets` folder and the link will work.)*
+1. Introduction to ASIC flow
+2. Verilog basics: syntax, operators, procedural blocks
+3. Combinational circuit coding and testbenches
+4. Sequential logic, FSM modeling, pipelines
+5. Synthesis flow and constraints
+6. Simulation strategies (ModelSim/Vivado)
+7. Verification basics and code coverage
+8. RTL to GDS overview
 
-### 🍀 Lecture Modules
-- **Module 1:** Introduction to ASIC Flow  
-- **Module 2:** Verilog Basics — Syntax, Operators, Procedural Blocks  
-- **Module 3:** Combinational Circuit Coding + Testbenches  
-- **Module 4:** Sequential Logic, FSM Modeling, Pipelines  
-- **Module 5:** Synthesis Flow & Constraints (DC Scripts)  
-- **Module 6:** Simulation Strategies (Modelsim/Vivado)  
-- **Module 7:** Verification Basics & Code Coverage  
-- **Module 8:** RTL to GDS Overview  
+Lab components:
 
-### 🧪 Lab Components
-- Verilog coding for combinational & sequential circuits  
-- Writing testbenches and waveform analysis  
-- Designing finite-state machines  
-- Synthesis using Vivado/Design Compiler  
-- Timing analysis  
-- Mini ASIC design project  
+- Verilog coding for combinational and sequential circuits
+- Testbenches and waveform analysis
+- Finite-state machine design
+- Synthesis using Vivado or Design Compiler
+- Timing analysis
+- Mini ASIC design project
 
-### 📂 Lecture Notes / Resources
-- [Lecture 1 Slides](assets/EC9036/lecture1.pdf)  
-- [Lecture 2 Slides](assets/EC9036/lecture2.pdf)  
-- [Lab Manual](assets/EC9036/labs/lab_manual.pdf)
+Resources:
 
----
+- [Lecture 1 slides](assets/EC9036/lecture1.pdf)
+- [Lecture 2 slides](assets/EC9036/lecture2.pdf)
+- [Lab manual](assets/EC9036/labs/lab_manual.pdf)
 
-## 📘 Add More Courses (Template)
+## ECC504 - Artificial Intelligence and Machine Learning
 
-Use this structure for any new course:
+Course level: B.Tech
+Department: Electronics and Communication Engineering
+Semester: Even
 
-```markdown
-## 📘 COURSE CODE — Course Name
+Course description. Fundamental and modern concepts in artificial intelligence and machine learning, covering supervised and unsupervised learning, model evaluation, neural networks, optimization, and applications.
 
-**Course Level:** UG/PG  
-**Department:** Electronics & Communication Engineering  
-**Semester:** Odd/Even  
+Syllabus: [Download ECC504 course content (PDF)](assets/ECC504_syllabus.pdf)
 
-### 🔍 Course Description
-(Write a short, 2–3 line description.)
+Lecture modules:
 
-### 📄 Syllabus / Course Content
-👉 [Download Syllabus (PDF)](assets/COURSE_CODE_syllabus.pdf)
+1. Introduction to AI, intelligent agents, search
+2. Machine learning basics, loss functions, generalization
+3. Supervised learning: regression and classification
+4. Naive Bayes, KNN, decision trees, random forests
+5. SVM, bias-variance, regularization
+6. Neural networks and backpropagation
+7. Deep learning: CNN and RNN basics
+8. AI applications and ML pipelines
 
-### 🍀 Lecture Modules
-- Module 1: Topic  
-- Module 2: Topic  
-- Module 3: Topic  
-- …  
+Lab components:
 
-### 🧪 Lab Components
-- Lab 1:  
-- Lab 2:  
-- …  
+- Python for machine learning
+- Data preprocessing and feature engineering
+- Training classical ML models
+- Neural network training with TensorFlow or PyTorch
+- Mini projects in image, speech, or data classification
 
-### 📂 Lecture Notes / Resources
-- [Lecture 1](assets/COURSE_CODE/lecture1.pdf)  
-- [Lecture 2](assets/COURSE_CODE/lecture2.pdf)  
+Resources:
 
----
-
-## 📘 ECC504 — Artificial Intelligence & Machine Learning
-
-**Course Level:** UG  
-**Department:** Electronics & Communication Engineering  
-**Semester:** Even Semester  
-
-### 🔍 Course Description
-This course introduces fundamental and modern concepts in Artificial Intelligence and Machine Learning. It covers supervised/unsupervised learning, model evaluation, neural networks, optimization, and applications in real-world decision-making.
-
-### 📄 Syllabus / Course Content  
-👉 [Download ECC504 Course Content (PDF)](assets/ECC504_syllabus.pdf)
-
-*(Upload your syllabus as `assets/ECC504_syllabus.pdf` in your repository.)*
-
-### 🍀 Lecture Modules
-- **Module 1:** Introduction to AI, intelligent agents, search  
-- **Module 2:** Machine Learning basics, loss functions, generalization  
-- **Module 3:** Supervised Learning – Regression, Classification  
-- **Module 4:** Naive Bayes, KNN, Decision Trees, Random Forest  
-- **Module 5:** SVM, Bias–Variance, Regularization  
-- **Module 6:** Neural Networks, Backpropagation  
-- **Module 7:** Deep Learning (CNN/RNN basics)  
-- **Module 8:** Introduction to AI applications, ML pipelines  
-
-### 🧪 Lab Components
-- Python programming basics for ML  
-- Data preprocessing, feature engineering  
-- Training classical ML models  
-- Neural network training using TensorFlow/PyTorch  
-- Mini Projects (image/speech/data classification)  
-
-### 📂 Lecture Notes / Resources
-- [Lecture 1 Slides](assets/ECC504/lecture1.pdf)  
-- [Lecture 2 Slides](assets/ECC504/lecture2.pdf)  
-- [Lab Manual](assets/ECC504/labs/lab_manual.pdf)
+- [Lecture 1 slides](assets/ECC504/lecture1.pdf)
+- [Lecture 2 slides](assets/ECC504/lecture2.pdf)
+- [Lab manual](assets/ECC504/labs/lab_manual.pdf)

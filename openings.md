@@ -4,41 +4,27 @@ title: "Openings"
 permalink: /openings/
 ---
 
-# Openings & Opportunities
+# Openings
 
-I am looking for motivated students interested in **Edge AI, TinyML, audio/biosignal processing, agentic AI, and VLSI**. Opportunities span short internships to long-term research.
+I welcome motivated students interested in edge AI, TinyML, audio and biosignal processing, agentic AI, and VLSI. Opportunities range from short internships to long-term research.
 
----
+## Current opportunities
 
-## Current Opportunities
+| Type | Who | Mode |
+|---|---|---|
+| Research internship | UG (final year) or PG, any institution | Hybrid |
+| Project students | NIT Durgapur UG/PG | On-campus |
+| PhD scholars | M.Tech/M.E. holders | On-campus, through institute admission |
+| JRF / project staff | As per sponsored projects | On-campus, when funded positions open |
 
-| Type | Who | Mode | Notes |
-|---|---|---|---|
-| **Research Internship** | UG (final yr) / PG, any institution | Hybrid | 6 projects open → see [Internships](/internships/) |
-| **Project Students** | NIT Durgapur UG/PG | On-campus | B.Tech / M.Tech thesis projects |
-| **PhD Scholars** | M.Tech / M.E. holders | On-campus | Through institute admission cycles |
-| **JRF / Project Staff** | As per sponsored projects | On-campus | Announced when funded positions open |
+Current internship projects are listed on the [Internships](/internships/) page.
 
----
+## Background I look for
 
-## What I Look For
+A solid foundation in programming (Python, or Verilog/VHDL for hardware projects), along with willingness to build, measure, and deploy models rather than only train them. Prior publications are not required.
 
-- Solid programming (Python; or Verilog/VHDL for hardware work)
-- Curiosity and commitment over prior publications
-- Willingness to build, measure, and deploy — not just train models
+## Contact
 
-## What You Get
+Email ssamui.ece@nitdgp.ac.in or samuisuman@gmail.com with a short note on your interests and a CV or GitHub link.
 
-- Hands-on work on publishable research problems
-- Mentorship toward a first-author paper (subject to contribution)
-- Experience deploying real models on real hardware
-
----
-
-## How to Reach Me
-
-- **Email:** ssamui.ece@nitdgp.ac.in, samuisuman@gmail.com
-- **Apply (interns):** see the form on the [Internships](/internships/) page
-- Include a short note on your interests + CV / GitHub link
-
-See also: [Research](/research/) · [Projects](/projects/)
+See also: [Research](/research/), [Projects](/projects/).
